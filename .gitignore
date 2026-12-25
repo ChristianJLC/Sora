@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-electron/
+release/
+.env
+.env.*
+!.env.example
+*.log
+
+# Imágenes de referencia de otra app: no son nuestras
+referencias/
