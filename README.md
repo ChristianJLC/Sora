@@ -103,7 +103,3 @@ Para hablarle, abre los ajustes con el engranaje y activa **Escuchar "Oye Sora"*
 ## Hecho con
 
 Electron, React, TypeScript, Vite, [Motion](https://motion.dev), Claude, [Whisper](https://github.com/openai/whisper) y [Silero VAD](https://github.com/snakers4/silero-vad).
-
-## Inspiración
-
-El diseño de la isla y el estilo del personaje se inspiran en una app que vi en un video. Este es un proyecto personal, sin relación con sus autores.
