@@ -1,0 +1,35 @@
+# Instalador de Windows (npm run instalador → release/). Ojo: el "name" de package.json (isla)
+# decide la carpeta de datos (%APPDATA%\isla: chat, ajustes, Spotify y modelo de voz). No cambiarlo.
+appId: com.christianjlc.sora
+productName: Sora
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**
+  - dist-electron/*.cjs
+  - package.json
+  # La interfaz ya va dentro de dist/: de node_modules solo hace falta lo de la voz y Windows.
+  - '!node_modules/{react,react-dom,scheduler,motion,framer-motion,motion-dom,motion-utils,@fontsource-variable,@anthropic-ai,fflate}/**'
+  - '!node_modules/onnxruntime-web/**'
+  - '!node_modules/onnxruntime-node/bin/**/{linux,darwin,arm64}/**'
+  - '!**/*.{map,md,d.ts}'
+extraResources:
+  - from: resources/voice
+    to: voice
+electronLanguages: [es, en-US]
+npmRebuild: false
+win:
+  target: [{ target: nsis, arch: [x64] }]
+  icon: build/icon.ico
+nsis:
+  oneClick: true
+  perMachine: false
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Sora
+  include: build/installer.nsh
+  artifactName: Sora-Instalador-${version}.${ext}
+  # Al desinstalar se conservan el chat, los ajustes y el modelo de voz.
+  deleteAppDataOnUninstall: false
+publish: null

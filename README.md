@@ -84,6 +84,18 @@ npm run dev
 
 Para hablarle, abre los ajustes con el engranaje y activa **Escuchar "Oye Sora"**. La primera vez se descarga el modelo de voz (unos 240 MB).
 
+### Instalarla como programa
+
+Para que Sora se abra sin terminal, crea su instalador:
+
+```powershell
+npm run instalador
+```
+
+Queda en la carpeta `release`. También puedes mirar si hay uno ya hecho en [Releases](https://github.com/ChristianJLC/Sora/releases). Windows puede avisar de "editor desconocido", porque el instalador no está firmado.
+
+La versión instalada busca tu archivo `.env` en `%APPDATA%\isla`: copia ahí el tuyo. Para que se abra al prender la PC, activa **Iniciar con Windows** en sus ajustes.
+
 ### Spotify (opcional)
 
 1. Crea una app en el [panel de Spotify](https://developer.spotify.com/dashboard).

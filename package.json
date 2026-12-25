@@ -2,7 +2,7 @@
   "name": "isla",
   "version": "0.1.0",
   "private": true,
-  "description": "Isla de escritorio con personaje animado",
+  "description": "Mascota de escritorio para Windows que te escucha, conversa y juega sola",
   "type": "module",
   "main": "dist-electron/main.cjs",
   "scripts": {
@@ -10,7 +10,8 @@
     "dev:demo": "node scripts/dev.mjs --demo",
     "build": "node scripts/build.mjs",
     "start": "electron .",
-    "typecheck": "tsc --noEmit -p ."
+    "typecheck": "tsc --noEmit -p .",
+    "instalador": "node scripts/installer.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.25.0",
@@ -29,8 +30,10 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.4.0",
     "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
     "esbuild": "^0.28.2",
     "typescript": "^7.1.2",
     "vite": "^8.4.5"
-  }
+  },
+  "author": "Christian Lazaro"
 }

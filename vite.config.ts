@@ -27,5 +27,6 @@ export default defineConfig({
   base: './',
   plugins: [react(), csp()],
   server: { port: 5173, strictPort: false },
-  build: { outDir: 'dist', emptyOutDir: true },
+  // Sin archivos incrustados: la CSP no deja ejecutar el módulo del micrófono como "data:".
+  build: { outDir: 'dist', emptyOutDir: true, assetsInlineLimit: 0 },
 });
