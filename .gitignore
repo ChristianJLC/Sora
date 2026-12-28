@@ -7,5 +7,3 @@ release/
 !.env.example
 *.log
 
-# Imágenes de referencia de otra app: no son nuestras
-referencias/
